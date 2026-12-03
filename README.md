@@ -1,8 +1,8 @@
 # Hi, I'm Ligaya 👋
 
-I build AI agents, workflows, and enablement tools that are functional, transparent, and actually teachable, for non-technical teams and educators.
+I build AI agents, workflows, and training materials that are functional, transparent, and actually teachable, for non-technical teams and educators.
 
-**Start here → [AI Agent, Automation & Enablement Portfolio](https://github.com/1beebe/ai-agent-portfolio)**
+**Start here → [AI Agent, Automation and Workflow Portfolio](https://github.com/1beebe/ai-agent-portfolio)**
 
 ## In 60 seconds
 - A portfolio of teachable AI workflows, with prompts and logic a non-engineer can follow
