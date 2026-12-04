@@ -11,6 +11,7 @@
 
 Recent builds:
 - [The Interviewer](https://github.com/1beebe/build-in-public): an interviewer that already knows what you shipped, then turns the conversation into post drafts in your own words, saved to Buffer. My Buffer Commit 2026 entry. Live: https://interviewer.lbeebe.com
+- [Writing agent evaluation](https://lbeebe.com/implementation/): 42 test drafts through a nonprofit's writing agent, which caught invented facts and led to a review checklist staff run on every draft
 - [Marble Descent](https://github.com/1beebe/marble-descent): phone tilt Marble Madness ode; short prompt beat a long brief (playable on GitHub Pages). Live demo: https://1beebe.github.io/marble-descent/
 - [Floss Party](https://github.com/1beebe/floss-party): a floss tracker that throws you a disco party, and where I'm learning to ship a full app end to end
 - [Beebe Qualitative Skills](https://github.com/1beebe/beebe-qualitative-skills): Claude Code skills for LLM-assisted qualitative research, completing my father's unfinished study
