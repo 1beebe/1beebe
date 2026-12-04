@@ -7,7 +7,7 @@
 ## In 60 seconds
 - 200+ professionals trained as of October 2026, most of whom would never call themselves technical
 - [AI Architect Program](https://github.com/1beebe/ai-architect-program): a community-run AI skills cohort, 144 registrants with no paid marketing, 96% satisfaction
-- I run my own work with a small team of AI agents, each with its own lane, and nothing goes out without my yes
+- I run my own work with a small team of AI agents, each with its own lane, and nothing goes out without my yes ([case study](https://github.com/1beebe/ai-agent-portfolio/blob/main/case-studies/agent-team-and-second-brain.md))
 
 Recent builds:
 - [The Interviewer](https://github.com/1beebe/build-in-public): an interviewer that already knows what you shipped, then turns the conversation into post drafts in your own words, saved to Buffer. My Buffer Commit 2026 entry. Live: https://interviewer.lbeebe.com
