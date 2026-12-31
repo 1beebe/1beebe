@@ -10,6 +10,7 @@
 - I run my own work with a small team of AI agents, each with its own lane, and nothing goes out without my yes ([case study](https://github.com/1beebe/ai-agent-portfolio/blob/main/case-studies/agent-team-and-second-brain.md))
 
 Recent builds:
+- [Where the Wind Sleeps](https://wind.lbeebe.com): a calm 3D flying game for phone or computer, made with AI over Christmas 2026. The valley and its music are all drawn and played by code
 - [The Interviewer](https://github.com/1beebe/build-in-public): an interviewer that already knows what you shipped, then turns the conversation into post drafts in your own words, saved to Buffer. My Buffer Commit 2026 entry. Live: https://interviewer.lbeebe.com
 - [Writing agent evaluation](https://lbeebe.com/implementation/): 42 test drafts through a nonprofit's writing agent, which caught invented facts and led to a review checklist staff run on every draft
 - [Marble Descent](https://github.com/1beebe/marble-descent): phone tilt Marble Madness ode; short prompt beat a long brief (playable on GitHub Pages). Live demo: https://1beebe.github.io/marble-descent/
